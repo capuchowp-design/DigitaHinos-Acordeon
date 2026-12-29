@@ -1,5 +1,5 @@
 // Mude este número a CADA publicação nova no GitHub (v3 -> v4 -> v5...)
-const CACHE_NAME = 'sanfona-v4';
+const CACHE_NAME = 'sanfona-v5';
 const HINOS_CACHE = 'sanfona-hinos-v1'; // hinos já abertos: preservado quando o app atualiza
 const CORE = ['./', './index.html', './manifest.json'];
 const EXTRA = [
